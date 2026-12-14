@@ -1,6 +1,6 @@
 
 export const facts = [
-  "I'm a third-year CSE student at COER University, Roorkee.",
+  "I'm a third-year CSE student",
   "My go-to backend stack is Java + Spring Boot.",
   "I built PayFlow, a payment orchestration platform, as a portfolio project.",
   "Trippy is my flagship project — a travel booking app with an agentic AI microservice.",
